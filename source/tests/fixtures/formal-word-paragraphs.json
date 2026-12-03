@@ -1,0 +1,154 @@
+[
+  {
+    "text": "Human First, AI Amplified.",
+    "style": "Title"
+  },
+  {
+    "text": "从工具使用者到工具创造者：生成式AI时代的工作重塑、员工福祉与个人发展",
+    "style": "Subtitle"
+  },
+  {
+    "text": "香港教育大学 | INT6140 工作与人力的未来趋势",
+    "style": ""
+  },
+  {
+    "text": "在线作品集网址：［发布后填入］",
+    "style": ""
+  },
+  {
+    "text": "01  个人职业画像与未来工作哲学",
+    "style": "Heading1"
+  },
+  {
+    "text": "我本科就读于数字媒体技术专业，接触过网页制作、UI设计和视频创作，也有教学、家教及采购助理经历。最初，我只把AI视为减少重复劳动、降低门槛的工具。随着生成式AI的发展，我发现自己也可以借助它将生活需求转化为网页和工作流程。",
+    "style": ""
+  },
+  {
+    "text": "我认为AI与英语类似：工具越强，并不意味着使用者就越有价值；专业知识、兴趣、经验和表达内容才是人的内核。课堂将数字化技能与人性化技能分别联系到如何做、为何做及为谁做（香港教育大学，2026b，第12–14页）。因此，我希望在技术之外发展沟通、独立判断和跨领域整合能力，成为能够连接技术与真实需求的人。",
+    "style": ""
+  },
+  {
+    "text": "02  前沿科技与未来工作重塑",
+    "style": "Heading1"
+  },
+  {
+    "text": "我选择生成式AI辅助智能体工作流，聚焦中小型灯具制造与贸易企业的询价和行政业务。从历史上看，互联网与全球外包改变了制造业的价值链（香港教育大学，2026e，第17页）；今天，AI进一步降低知识处理和软件实现的门槛，但技术进步并不等于企业同步采用。Howcroft与Taylor（2023）强调技术受到社会和组织条件塑造。OECD（2025）调查中，57%的未采用生成式AI的中小企业认为技术不适合业务，50%提到员工技能不足。小企业业务量有限时，复杂自动化未必划算。",
+    "style": ""
+  },
+  {
+    "text": "以家庭灯具业务为例，我观察到微信沟通、人工记录及产品资料整理等需求，并借助AI制作了GLORY多语言产品目录，提供搜索、分类及询价草稿功能。目前它只是本地原型，并非已部署的管理系统。未来可将询价内容提取、翻译、资料匹配和回复草稿交给AI，员工则负责核对型号、确认报价、处理异常及维护客户关系。涉及客户资料时应限制访问权限，并保留人工复核。社会技术系统理论强调人员、任务、结构与技术共同决定工作结果，因此转型不能只更换工具（香港教育大学，2026a，第30–33页）。",
+    "style": ""
+  },
+  {
+    "text": "课堂提出的公民开发者（Citizen Developer）模式，使非技术员工也有机会创建轻量应用（香港教育大学，2026b，第20页）。客服研究发现，AI辅助使每小时解决问题的数量平均增加15%，收益因员工经验而异（Brynjolfsson et al., 2025）。Gmyrek等（2025）则认为多数受影响岗位更可能被重构而非消失。对灯具企业而言，重复性行政招聘需求可能减少，原有员工可转向客户服务、知识维护及智能体监督，也可按需引入外部技术支持，但不能直接推断裁员规模。",
+    "style": ""
+  },
+  {
+    "text": "全球价值链带来多语言沟通及跨境协调需求，AI可辅助翻译，但文化语境、谈判和信任仍需人的判断。人口老龄化也可能加剧制造业用工压力（香港教育大学，2026e，第5–6、9页）。企业应结合员工行业经验和数字能力开展再培训，而不是以年龄决定谁适合转型。",
+    "style": ""
+  },
+  {
+    "text": "03  未来工作场所与员工福祉设计",
+    "style": "Heading1"
+  },
+  {
+    "text": "如果原本八小时的工作借助AI三小时就能完成，企业却不断增加任务，那么效率提升可能演变为内卷。Karimova（2026）指出AI系统可能带来劳动强度、自主权及隐私方面的心理社会风险。Lecture 8中的Google“20%自由时间”案例启发我思考：自由探索有利于创新，但并非所有员工都能真正使用这部分时间，高绩效压力仍然存在（香港教育大学，2026d，第6–11页）。",
+    "style": ""
+  },
+  {
+    "text": "我提出Human First员工自主发展机制：以成果和客观质量标准考核任务，原则上将常规工作控制在每天七个半小时以内，为所有员工保留至少半小时带薪自主发展时间，不以领导主观判断作为唯一门槛。超出基础保障的时间可在任务验收后按岗位调整，用于休息、学习和兴趣探索。企业与员工定期协商工作量，避免将效率红利全部变成额外任务。",
+    "style": ""
+  },
+  {
+    "text": "针对不同AI使用意愿，可提供自愿带薪培训、个人助手、同伴支持和适当奖励；尊重暂不转型者的专业贡献，鼓励有行业经验的员工与熟悉AI的同事互相学习。Ryan与Deci（2000）的自我决定理论说明自主感、胜任感和归属感的重要性。这也对应课堂的职场福祉五要素：安全、连接、工作生活和谐、价值感及成长机会（香港教育大学，2026c，第11–21页）。",
+    "style": ""
+  },
+  {
+    "text": "实施上，先通过访谈了解员工焦虑与业务瓶颈，界定问题，再选择一个询价流程开展小规模试点。比较试点前后的交付质量、返工率、实际自主时间和匿名压力反馈，邀请员工共同修订规则。借鉴Beckhard变革模型，从真实需求、共享愿景和可行的小行动降低抵触（香港教育大学，2026d，第29–35页）。这是尚待验证的方案，而非已实施成效。",
+    "style": ""
+  },
+  {
+    "text": "04  批判性学习反思与职业行动路线",
+    "style": "Heading1"
+  },
+  {
+    "text": "借助Gibbs（1988）的反思循环回顾本学期，我经历了从效率工具到技术替代焦虑，再到重新认识人的价值。AI让原本需要专门学习的网页和视觉制作更容易实现。制作IELTS学习网页、尝试图像与视频生成时，我也发现同样的提示词在不同模型中效果不同，反复调整会消耗时间和额度。并非每次偏差都值得修正：就像描述梦境一样，人难以完整表达脑中的想象。我开始学习先明确核心需求、区分必要与次要细节，并在资源有限时接受符合目标的结果。",
+    "style": ""
+  },
+  {
+    "text": "企业交流及求职观察也让我发现，传统从业者可能担忧不会AI，而AI学习者可能担忧只有工具能力、缺少行业积累。个人邮件助手的紧急提醒与每周简报，以及机器人仿真中的需求讨论与迭代，让我体会到信息整合、真实业务理解及判断的重要性。课堂不是我认知变化的唯一来源，但为这些实践提供了理解框架。",
+    "style": ""
+  },
+  {
+    "text": "未来六个月，我计划提升英语、AI应用开发与测试能力，寻找FDE、客户成功或AI解决方案相关实习，并完善一个能展示需求、原型和反馈的真实项目。毕业后一年，我希望结合Gap计划深入行业知识，持续探索个人项目和表达能力，每季度回顾作品、反馈及技能差距。借鉴T型技能与情景分析（香港教育大学，2026e，第24页；香港教育大学，2026f，第3–4页），如果AI快速普及，我将深化工作流与解决方案能力；如果企业转型较慢，则优先积累业务和客户经验。我的目标不是无所不能，而是能够主动学习、整合信息、识别能力边界并寻求协作。AI时代不必只追求更快，也可以让人有更多空间发展自己。",
+    "style": ""
+  },
+  {
+    "text": "参考文献（References）",
+    "style": "Heading1"
+  },
+  {
+    "text": "Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at work.  The Quarterly Journal of Economics, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "Gibbs, G. (1988). Learning by doing: A guide to teaching and learning methods. Further Education Unit.",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., & Troszyński, M. (2025). Generative AI and jobs: A 2025 update [Research brief]. International Labour Organization. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "Howcroft, D., & Taylor, P. (2023). Automation and the future of work: A social shaping of technology approach. New Technology, Work and Employment, 38(2), 351–370. https://doi.org/10.1111/ntwe.12240",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "Karimova, T. (2026). AI systems @ work: A changing psychosocial work environment (ILO Working Paper No. 170). International Labour Organization. https://doi.org/10.54394/00034098",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "OECD. (2025). Generative AI and the SME workforce: New survey evidence. OECD Publishing. https://doi.org/10.1787/2d08b99d-en",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "课程讲义（Course materials）",
+    "style": "Heading2"
+  },
+  {
+    "text": "香港教育大学. (2026a). Lecture 03: Digital transformation to the work mode [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359760",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "香港教育大学. (2026b). Lecture 04: Emerging skills and the changing nature of work [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359765",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "香港教育大学. (2026c). Lecture 07: Workplace design for well-being and collaboration [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359774",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "香港教育大学. (2026d). Lecture 08: Organizational culture and change management [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359777",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "香港教育大学. (2026e). Lecture 09: Globalization and demographic shifts [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359781",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "香港教育大学. (2026f). Lecture 10: Strategic workforce planning and scenario analysis [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359783",
+    "style": "AcademicReference"
+  },
+  {
+    "text": "生成式AI使用声明",
+    "style": "Heading1"
+  },
+  {
+    "text": "本作品集的个人经历、职业价值观、研究方向及员工自主发展机制来自本人提供的口述与讨论。使用ChatGPT辅助检索和核对文献、整理访谈、匹配课堂理论、组织结构及生成与修订文字初稿；原有项目中使用Codex等AI工具辅助原型开发，并使用ChatGPT和Muse辅助个人邮件管理。最终提交前，本人将核对事实及引用、审阅和修改正文，并对提交内容负责。现有项目截图为实际记录；正式分析图表由本人按课程要求制作。",
+    "style": ""
+  }
+]

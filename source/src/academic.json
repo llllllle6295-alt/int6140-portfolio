@@ -1,0 +1,341 @@
+{
+  "charts": [],
+  "references": [
+    {
+      "wordIndex": 22,
+      "text": "Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at work.  The Quarterly Journal of Economics, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044",
+      "runs": [
+        {
+          "text": "Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at work. ",
+          "italic": false
+        },
+        {
+          "text": " The Quarterly Journal of Economics, 140",
+          "italic": true
+        },
+        {
+          "text": "(2), 889–942. https://doi.org/10.1093/qje/qjae044",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 23,
+      "text": "Gibbs, G. (1988). Learning by doing: A guide to teaching and learning methods. Further Education Unit.",
+      "runs": [
+        {
+          "text": "Gibbs, G. (1988). ",
+          "italic": false
+        },
+        {
+          "text": "Learning by doing: A guide to teaching and learning methods.",
+          "italic": true
+        },
+        {
+          "text": " Further Education Unit.",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 24,
+      "text": "Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., & Troszyński, M. (2025). Generative AI and jobs: A 2025 update [Research brief]. International Labour Organization. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+      "runs": [
+        {
+          "text": "Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., & Troszyński, M. (2025). ",
+          "italic": false
+        },
+        {
+          "text": "Generative AI and jobs: A 2025 update",
+          "italic": true
+        },
+        {
+          "text": " [Research brief]. International Labour Organization. https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 25,
+      "text": "Howcroft, D., & Taylor, P. (2023). Automation and the future of work: A social shaping of technology approach. New Technology, Work and Employment, 38(2), 351–370. https://doi.org/10.1111/ntwe.12240",
+      "runs": [
+        {
+          "text": "Howcroft, D., & Taylor, P. (2023). Automation and the future of work: A social shaping of technology approach. ",
+          "italic": false
+        },
+        {
+          "text": "New Technology, Work and Employment, 38",
+          "italic": true
+        },
+        {
+          "text": "(2), 351–370. https://doi.org/10.1111/ntwe.12240",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 26,
+      "text": "Karimova, T. (2026). AI systems @ work: A changing psychosocial work environment (ILO Working Paper No. 170). International Labour Organization. https://doi.org/10.54394/00034098",
+      "runs": [
+        {
+          "text": "Karimova, T. (2026). ",
+          "italic": false
+        },
+        {
+          "text": "AI systems @ work: A changing psychosocial work environment",
+          "italic": true
+        },
+        {
+          "text": " (ILO Working Paper No. 170). International Labour Organization. https://doi.org/10.54394/00034098",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 27,
+      "text": "OECD. (2025). Generative AI and the SME workforce: New survey evidence. OECD Publishing. https://doi.org/10.1787/2d08b99d-en",
+      "runs": [
+        {
+          "text": "OECD. (2025). ",
+          "italic": false
+        },
+        {
+          "text": "Generative AI and the SME workforce: New survey evidence.",
+          "italic": true
+        },
+        {
+          "text": " OECD Publishing. https://doi.org/10.1787/2d08b99d-en",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 28,
+      "text": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68",
+      "runs": [
+        {
+          "text": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. ",
+          "italic": false
+        },
+        {
+          "text": "American Psychologist, 55",
+          "italic": true
+        },
+        {
+          "text": "(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68",
+          "italic": false
+        }
+      ],
+      "group": "research"
+    },
+    {
+      "wordIndex": 30,
+      "text": "香港教育大学. (2026a). Lecture 03: Digital transformation to the work mode [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359760",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026a). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 03: Digital transformation to the work mode",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359760",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    },
+    {
+      "wordIndex": 31,
+      "text": "香港教育大学. (2026b). Lecture 04: Emerging skills and the changing nature of work [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359765",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026b). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 04: Emerging skills and the changing nature of work",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359765",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    },
+    {
+      "wordIndex": 32,
+      "text": "香港教育大学. (2026c). Lecture 07: Workplace design for well-being and collaboration [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359774",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026c). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 07: Workplace design for well-being and collaboration",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359774",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    },
+    {
+      "wordIndex": 33,
+      "text": "香港教育大学. (2026d). Lecture 08: Organizational culture and change management [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359777",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026d). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 08: Organizational culture and change management",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359777",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    },
+    {
+      "wordIndex": 34,
+      "text": "香港教育大学. (2026e). Lecture 09: Globalization and demographic shifts [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359781",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026e). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 09: Globalization and demographic shifts",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359781",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    },
+    {
+      "wordIndex": 35,
+      "text": "香港教育大学. (2026f). Lecture 10: Strategic workforce planning and scenario analysis [课程讲义]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359783",
+      "runs": [
+        {
+          "text": "香港教育大学",
+          "italic": false
+        },
+        {
+          "text": ". (2026f). ",
+          "italic": false
+        },
+        {
+          "text": "Lecture 10: Strategic workforce planning and scenario analysis",
+          "italic": true
+        },
+        {
+          "text": " [",
+          "italic": false
+        },
+        {
+          "text": "课程讲义",
+          "italic": false
+        },
+        {
+          "text": "]. Moodle. https://moodle.eduhk.hk/mod/resource/view.php?id=359783",
+          "italic": false
+        }
+      ],
+      "group": "course"
+    }
+  ],
+  "aiStatement": "本作品集的个人经历、职业价值观、研究方向及员工自主发展机制来自本人提供的口述与讨论。使用ChatGPT辅助检索和核对文献、整理访谈、匹配课堂理论、组织结构及生成与修订文字初稿；原有项目中使用Codex等AI工具辅助原型开发，并使用ChatGPT和Muse辅助个人邮件管理。最终提交前，本人将核对事实及引用、审阅和修改正文，并对提交内容负责。现有项目截图为实际记录；正式分析图表由本人按课程要求制作。",
+  "aiParagraph": {
+    "wordIndex": 37,
+    "text": "本作品集的个人经历、职业价值观、研究方向及员工自主发展机制来自本人提供的口述与讨论。使用ChatGPT辅助检索和核对文献、整理访谈、匹配课堂理论、组织结构及生成与修订文字初稿；原有项目中使用Codex等AI工具辅助原型开发，并使用ChatGPT和Muse辅助个人邮件管理。最终提交前，本人将核对事实及引用、审阅和修改正文，并对提交内容负责。现有项目截图为实际记录；正式分析图表由本人按课程要求制作。",
+    "runs": [
+      {
+        "text": "本作品集的个人经历、职业价值观、研究方向及员工自主发展机制来自本人提供的口述与讨论。使用ChatGPT辅助检索和核对文献、整理访谈、匹配课堂理论、组织结构及生成与修订文字初稿；原有项目中使用Codex等AI工具辅助原型开发，并使用ChatGPT和Muse辅助个人邮件管理。最终提交前，本人将核对事实及引用、审阅和修改正文，并对提交内容负责。现有项目截图为实际记录；正式分析图表由本人按课程要求制作。",
+        "italic": false
+      }
+    ]
+  },
+  "headings": {
+    "references": "参考文献（References）",
+    "course": "课程讲义（Course materials）",
+    "ai": "生成式AI使用声明"
+  },
+  "archive": "/assets/INT6140_Archive.pdf"
+}
