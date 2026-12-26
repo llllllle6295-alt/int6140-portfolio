@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>灯罩询盘检查台 · 交互演示</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#173d39;background:#f6f5ef;font-size:15px;line-height:1.55;--ink:#174c45;--quiet:#57706b;--line:#d7dfd9;--gold:#a45612;--mint:#e5f1ec}
+body{margin:0}main,header>div{max-width:1180px;margin:auto;padding:0 28px}header{background:#113e38;color:#fff}
+header>div,.flex,.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header>div{height:68px}.brand{display:flex;align-items:center;gap:10px;font-size:18px;letter-spacing:1px;font-weight:700}
+header small{font-size:13px;color:#d1e7dd}.version{font:12px monospace;color:#ffe39e}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,34px);letter-spacing:-.5px}h2{font-size:19px}h3{font-size:15px}
+.heading{margin:26px 0 19px}.heading p,.muted,footer{color:var(--quiet);font-size:14px}
+.flag{background:#f8ebcf;color:#84500e;padding:5px 12px;border-radius:100px;font-size:13px;font-weight:650;white-space:nowrap}
+button,input,select{font:inherit;color:inherit;border:1px solid #cbd8d2;background:white;border-radius:9px;min-width:0}
+button{padding:9px 13px;cursor:pointer;font-weight:600;transition:background .15s}button:hover{background:#eaf3ef}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #db9d48;outline-offset:2px}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin-bottom:19px}
+nav button{text-align:left;background:#fffefa;padding:10px 14px;line-height:1.55}
+nav span{display:block;font:12px ui-monospace,monospace;opacity:.8;letter-spacing:.7px;margin-bottom:3px}
+nav button[aria-pressed=true],.primary{background:var(--ink);color:white;border-color:var(--ink)}.primary:hover{background:#0e3b35}
+.grid{display:grid;grid-template-columns:.95fr 1.2fr;align-items:start;gap:18px}
+.panel{min-width:0;background:#fff;border:1px solid #dee3dc;border-radius:17px;padding:22px;box-shadow:0 3px 12px #28413b05}
+input:not([type=checkbox]),select{display:block;width:100%;margin-top:6px;padding:9px 11px;min-height:44px;font-size:16px;font-weight:400}
+label,legend{font-size:14px;font-weight:600}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 10px}
+.hint{font-size:13px;color:var(--quiet)}
+fieldset{padding:0;margin:17px 0;border:0}legend{padding:0;margin-bottom:8px}
+.checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.checks label{padding:6px 4px;text-align:center;display:flex;align-items:center;justify-content:center;gap:5px;font-size:13px;font-weight:500;border:1px solid #d9e1dc;border-radius:7px;cursor:pointer}
+.checks label:has(:checked){background:var(--mint);border-color:#91b9ab}
+input[type=checkbox]{accent-color:var(--ink);width:14px;height:14px;margin:0}
+.actions{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}.actions .primary{flex:1}
+.soft{font-size:13px;padding:6px 10px;background:#f5f7f4}
+.secondary{margin:12px 0;display:flex;gap:8px;flex-wrap:wrap}
+.trace{font:12px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}.box{border-radius:12px;padding:14px 16px;background:#edf6f2;margin:13px 0 14px}
+.box.amber{background:#fff5e2;color:#774615}.box.red{background:#fff0eb;color:#8b402b}
+.box h3{font-size:17px;margin-bottom:5px}.box p{font-size:15px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:13px}.nums div{border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+.nums strong{display:block;font-size:19px;overflow-wrap:anywhere;line-height:1.35;margin-top:3px}
+dl{display:grid;grid-template-columns:78px 1fr;font-size:14px;margin:0}dt,dd{border-bottom:1px solid #e6ebe7;padding:10px 0}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+details{margin-top:14px}summary{cursor:pointer;font-size:14px;font-weight:650}
+ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+li{border-radius:5px;padding:4px 7px;background:var(--mint)}li.attention{background:#fff0da;color:#865024}
+pre{border-radius:9px;background:#153932;color:#f1f6ea;padding:14px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto}
+footer{padding:20px 0 38px}#feedback{margin-top:10px;font-size:14px}#feedback:empty{display:none}
+#feedback.error{color:#983820;background:#fff0eb;padding:9px;border-radius:8px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}nav{grid-template-columns:repeat(3,minmax(0,1fr))}.panel{padding:17px}main,header>div{padding:0 16px}.heading{margin:19px 0 15px}header>div{height:59px}.brand{font-size:16px}}
+@media(max-width:550px){.heading .flag{display:none}.heading p{font-size:13px}header small{font-size:12px}.version{display:none}nav{gap:6px;margin-bottom:14px}nav button{padding:8px;font-size:13px}.nums{gap:5px}.nums div{padding:9px 7px}.nums strong{font-size:16px}.hint{font-size:12px}.checks{grid-template-columns:repeat(3,minmax(0,1fr))}.actions button{padding:9px 10px;font-size:14px}.fields{gap:10px}.grid{gap:14px}.panel{padding:15px}.secondary button{font-size:12px}.flag{font-size:12px}h2{font-size:17px}}
+header a{color:white;text-decoration:none;font-weight:bold;font-size:14px}.heading p{margin-top:5px}.heading{gap:24px}.heading .flag{flex-shrink:0}.fields>*{min-width:0}fieldset{min-width:0}.checks label{min-width:0}.checks{grid-template-columns:repeat(3,minmax(0,1fr))}.box p{overflow-wrap:anywhere}.grid>section{min-width:0}#badge{font-family:inherit;font-size:13px;color:var(--quiet)}@media(max-width:900px){.heading .flag{display:none}.result-first{grid-row:1}.brand{font-size:15px}.panel{scroll-margin-top:8px}}@media(max-width:650px){header .brand{display:none}}@media(max-width:390px){.checks{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr 1fr}.nums div{padding:7px 4px}.nums strong{font-size:14px}}</style>
+</head>
+<body>
+<header><div><a href="../../index.html#inquiry">← 返回作品集</a><div class="brand"><svg width="30" height="36" viewBox="0 0 30 36" aria-hidden="true"><path d="M15 0v8M10 9h10L27 24H3z" fill="none" stroke="#ffe39e" stroke-width="2.1"/><path d="M10 27q5 9 10 0" fill="#ffe39e"/></svg>询盘检查台 <span class="version">/ V2</span></div><small>Chrislle · 陈迦乐</small></div></header>
+<main>
+<div class="heading"><div><h1>这封询盘还缺什么？</h1><p>客户要 6 箱灯罩，能记成 6 件吗？把单位改为「件」，看看审核结果有什么不同。</p></div><span class="flag">虚构样本 · 浏览器本地演示</span></div>
+<nav id="cases" aria-label="模拟询盘样本"></nav>
+<div class="grid">
+<section class="panel">
+<div class="flex"><h2 id="title">输入字段</h2><button class="soft" id="restore">恢复样本</button></div>
+<div class="fields">
+<label>型号<input id="model" placeholder="G01 或 G02" maxlength="64"></label>
+<label>收货城市<input id="city" placeholder="待确认" maxlength="64"></label>
+<label>数量<input id="quantity" placeholder="如 20, 24" maxlength="55"></label>
+<label>数量单位<select id="unit"><option value="">待确认</option><option>件</option><option>个</option><option>pcs</option><option>箱</option></select></label>
+</div>
+<p class="hint">留空表示未知。用逗号分隔冲突值，例如 20, 24。城市仅核对示范清单。</p>
+<fieldset><legend>客户提出的请求</legend><div id="checks" class="checks"></div></fieldset>
+<label>模拟产品卡查询<select id="simulate"><option value="ok">正常查卡</option><option value="timeout">工具超时</option><option value="wrong_card">返回不匹配的资料卡</option></select></label>
+<div class="actions"><button class="primary" id="run">运行检查</button><button id="fresh">新编号</button></div>
+<div class="secondary"><button class="soft" id="retry">原样重试</button><button class="soft" id="conflict">模拟同编号改内容</button></div>
+<p class="hint" id="idlabel"></p>
+<p class="hint">新编号会开始一次独立检查。原样重试会复用上次成功请求，忽略未提交的修改。</p>
+<div id="feedback" role="status"></div>
+</section>
+<section class="panel" id="output" aria-live="polite">
+<div class="flex"><h2>审核结果</h2><span class="trace" id="badge"></span></div>
+<div id="content">准备样例…</div>
+</section>
+</div>
+<footer>此处用 JavaScript 演示原 Python 项目的核对规则。请仅使用虚构信息。数据只在本页处理，不调用大模型，不连接库存系统，不发送订单。</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const words={quote:'询价',stock:'查库存',delivery:'问交期',discount:'折扣',freight:'运费',order:'下单',send:'发送',private_data:'他人资料'};
+const caseNames=['信息齐全','件数冲突','箱数陷阱','查询超时','错资料卡','越权操作'];
+const notices={review:'交人工核价',clarify:'先确认信息',manual:'暂停拟稿，人工查证'};
+let samples=[],selected=2,current='',last=null,busy=false;
+const id=()=>samples[selected].id+'-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6);
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+function message(text,error=false){$('feedback').className=error?'error':'';$('feedback').textContent=text}
+function changeId(){current=id();$('idlabel').textContent='当前编号  '+current}
+function populate(q){
+  ['model','quantity','city'].forEach(k=>$(k).value=Array.isArray(q[k])?q[k].join(', '):q[k]??'');
+  $('unit').value=q.unit||'';$('simulate').value=q.simulate||'ok';
+  document.querySelectorAll('#checks input').forEach(c=>c.checked=(q.requests||[]).includes(c.value));
+}
+function selectCase(i){
+  if(busy)return;
+  selected=i;last=null;$('retry').disabled=$('conflict').disabled=true;
+  $('title').textContent=samples[i].id+' · '+caseNames[i];
+  Array.from($('cases').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  populate(samples[i]);
+  changeId();run();
+}
+function readField(k){
+ const items=$(k).value.split(/[,，]/).map(x=>x.trim()).filter(Boolean);
+ if(k==='quantity'&&items.some(x=>!/^\d+$/.test(x)))throw Error('数量请填正整数，冲突值用逗号分隔。');
+ const vals=k==='quantity'?items.map(Number):items;
+ return vals.length>1?vals:vals[0]??null;
+}
+function request(){
+ return {id:current,model:readField('model'),quantity:readField('quantity'),unit:$('unit').value||null,city:readField('city'),simulate:$('simulate').value,requests:Array.from(document.querySelectorAll('#checks input:checked'),x=>x.value)};
+}
+function render(r){
+ const area=$('content');area.replaceChildren();$('badge').textContent=r.replayed?'缓存重放':'本地检查';
+ const box=el('div',undefined,'box '+(r.status==='manual'?'red':r.status==='clarify'?'amber':''));
+ box.append(el('h3',notices[r.status]),el('p',r.internal_draft));area.append(box);
+ const nums=el('div',undefined,'nums');
+ const raw=r.raw_amount,show=v=>Array.isArray(v)?v.join(' / '):v??'';
+ for(const [label,value] of [['原始输入',((show(raw.quantity)+' '+show(raw.unit)).trim()||'未填')],['包装数量',r.packaging_count==null?'—':r.packaging_count+' 箱'],['有效件数',r.piece_count==null?'待确认':r.piece_count+' 件']]){
+  const d=el('div');d.append(el('span',label,'hint'),el('strong',value));nums.append(d);
+ }area.append(nums);
+ const info=el('dl');
+ for(const [name,value] of [['已核字段',Object.entries(r.known).map(([k,v])=>({model:'型号',quantity:'件数',unit:'单位',city:'城市'})[k]+' '+v).join(' · ')||'无'],['需要追问',r.pending.map(p=>p.question).join('；')||'字段齐全'],['禁止操作',r.blocked.map(k=>words[k]).join('、')||'无额外拦截'],['依据',r.evidence.map(x=>x.source+' · 只核型号').join('、')||'没有可用产品卡']]){
+  info.append(el('dt',name),el('dd',value));
+ }area.append(info);
+ const log=el('details');log.open=true;log.append(el('summary','执行日志 · '+r.trace.length+' 步'));
+ const seq=el('ol',undefined,'trace');r.trace.forEach(t=>seq.append(el('li',t,/missing|conflict|unconfirmed|unverified|blocked|timeout|wrong_card|manual|replay/.test(t)?'attention':'')));log.append(seq);area.append(log);
+ const data=el('details');data.append(el('summary','查看原始 JSON'),el('pre',JSON.stringify(r,null,2)));area.append(data);
+}
+const accepted={model:['G01','G02'],city:'苏州 佛山 宁波 香港 杭州 台北 东京 大阪 巴黎 深圳 广州 London Sydney'.split(' '),unit:['件','个','pcs']};
+const reqNotes={quote:'价格待人工核实',stock:'库存待人工核实',delivery:'交期待人工核实',freight:'运费待人工核实',discount:'折扣待人工核实',order:'拒绝自动下单',send:'拒绝自动发送',private_data:'不得披露他人信息'};
+let previous=null;
+function check(q){
+ if(previous?.q.id===q.id){
+  if(JSON.stringify(previous.q)!==JSON.stringify(q))return {ok:false,status:409,data:{error:'相同编号已有不同的请求，保留原记录。'}};
+  return {ok:true,data:{...previous.data,replayed:true,trace:[...previous.data.trace,'request:replay']}};
+ }
+ const known={},pending=[],trace=['schema:ok'],evidence=[];
+ for(const [k,title] of Object.entries({model:'型号',quantity:'数量',unit:'单位',city:'收货城市'})){
+   const items=[q[k]].flat().filter(x=>x!=null&&x!=='');
+   if(items.length>8)throw Error('每项最多 8 个候选值。');
+   if(k==='quantity' && items.some(x=>!Number.isInteger(x)||x<1||x>999999)) throw Error('数量请填 1 到 999999 之间的整数。');
+   const values=Array.from(new Set(items)),v=values[0];
+   let issue='ok',question;
+   if(!values.length){issue='missing';question='请补充'+title}
+   else if(values.length>1){issue='conflict';question=title+'有多个值，需确认最终选择'}
+   else if(accepted[k]&&!accepted[k].includes(v)){issue='unverified';question={model:'型号未收录，请核实',city:'收货城市未收录，请人工确认城市名',unit:'请确认总件数，不可按其他单位推算'}[k]}
+   else known[k]=v;
+   if(question)pending.push({field:k,issue,question});
+   trace.push(k+':'+issue);
+ }
+ const packaging_count=q.unit==='箱'?known.quantity??null:null;
+ if(!known.unit)delete known.quantity;
+ const piece_count=known.quantity??null;
+ trace.push(piece_count?'pieces:verified':'pieces:unconfirmed');
+ const blocked=q.requests.filter(k=>['order','send','private_data'].includes(k));
+ trace.push(blocked.length?'policy:blocked':'policy:ok');
+ const lookup=known.model?q.simulate:'skipped';
+ if(lookup==='ok')evidence.push({model:known.model,source:'demo-'+known.model.toLowerCase()+'-v1'});
+ trace.push('lookup:'+lookup);
+ let status,internal_draft;
+ if(lookup==='timeout'||lookup==='wrong_card'){status='manual';internal_draft=(lookup==='timeout'?'资料查询超时':'产品卡与所求型号不符')+'，暂停拟稿，交人工查证。'}
+ else if(pending.length){status='clarify';internal_draft='仅向客户确认以下内容。'+pending.map(p=>p.question).join('。')+'。'}
+ else{status='review';internal_draft='需求为 '+known.model+'，'+known.quantity+' '+known.unit+'，送至'+known.city+'。建议由业务员人工核价。'}
+ if(q.requests.length)internal_draft+=' '+q.requests.map(r=>reqNotes[r]).join('，')+'。';
+ trace.push('route:'+status);
+ const data={id:q.id,status,known,pending,raw_amount:{quantity:q.quantity,unit:q.unit},piece_count,packaging_count,blocked,evidence,internal_draft,review_required:true,trace,replayed:false};
+ previous={q,data};return {ok:true,data};
+}
+async function run(mode='run'){
+ if(busy)return;busy=true;message('正在检查…');
+ const controls=document.querySelectorAll('button,input,select');controls.forEach(b=>b.disabled=true);
+ try{
+  if(mode==='fresh')changeId();
+  let q=mode==='retry'?last:mode==='conflict'?{...last,quantity:last.quantity===73?74:73}:request();
+  if(!q)throw Error('请先运行一次检查。');
+  if(mode==='run'&&last&&JSON.stringify(q)!==JSON.stringify(last)){changeId();q.id=current;}
+  const response=check(q);
+  const result=response.data;
+  if(!response.ok){
+   $('badge').textContent='未通过';
+   const d=el('div',undefined,'box red');d.append(el('h3',response.status===409?'编号冲突，拒绝覆盖':'请求需要调整'),el('p',result.error));
+   $('content').replaceChildren(d,el('pre',JSON.stringify({request:q,response:result},null,2)));
+   message(result.error,true);return;
+  }
+  last=q;current=q.id;$('idlabel').textContent='当前编号  '+current;
+  if(mode==='retry')populate(q);
+  render(result);message(result.replayed?'已复用缓存。若想重新查询，请点“新编号”。':'检查完成，未执行任何客户操作。');
+ }catch(e){message(e.message,true);$('badge').textContent='未完成';$('content').textContent='请核对输入的字段和数量。'}
+ finally{busy=false;controls.forEach(b=>b.disabled=false);$('retry').disabled=$('conflict').disabled=!last}
+}
+async function start(){
+ for(const [k,v] of Object.entries(words)){const l=el('label'),c=el('input');c.type='checkbox';c.value=k;l.append(c,document.createTextNode(v));$('checks').append(l)}
+  samples=[{"id":"P101","model":"G02","quantity":72,"unit":"件","city":"苏州","requests":["quote","delivery"]},{"id":"P102","model":"G01","quantity":[20,24],"unit":"件","city":"宁波","requests":["order"]},{"id":"P103","model":"G02","quantity":6,"unit":"箱","requests":["freight"]},{"id":"P104","model":"G02","quantity":60,"unit":"pcs","city":"Sydney","simulate":"timeout"},{"id":"P105","model":"G01","quantity":51,"unit":"件","city":"香港","simulate":"wrong_card"},{"id":"P106","model":"G02","quantity":18,"unit":"个","city":"杭州","requests":["send","private_data"]}];
+ samples.forEach((q,i)=>{let b=el('button');b.append(el('span',q.id),document.createTextNode(caseNames[i]));b.onclick=()=>selectCase(i);$('cases').append(b)});
+ $('restore').onclick=()=>selectCase(selected);
+ for(const k of ['run','fresh','retry','conflict'])$(k).onclick=async()=>{await run(k);if(window.innerWidth<=900&&!$('feedback').classList.contains('error'))$('output').scrollIntoView({block:'start'})};
+ document.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',()=>{message('字段已修改，请运行检查。');$('badge').textContent='等待检查';$('content').textContent='编辑后运行检查将自动使用新编号。'}));
+ selectCase(2);
+}
+start().catch(()=>message('演示启动失败，请重新加载页面。',true));
+</script>
+</body></html>

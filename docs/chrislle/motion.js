@@ -109,3 +109,46 @@ function tick(){if(until)remaining=Math.max(0,Math.ceil((until-Date.now())/1000)
 $('#startTime').onclick=()=>{if(!remaining)remaining=900;until=until?0:Date.now()+remaining*1000;tick()};
 setInterval(()=>{if(until)tick()},500);
 demo.addEventListener('close',()=>{if(until){tick();until=0;tick()}});
+
+// One player per project keeps the alternate edit in the same place.
+for (const group of all('.switches')) {
+ const article=group.closest('article'),frame=article.querySelector('.frame'),vid=frame.querySelector('video');
+ const play=frame.querySelector('button');
+ group.onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button||button.getAttribute('aria-pressed')==='true') return;
+  for(const item of group.querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===button));
+  const {file,poster,title}=button.dataset;
+  const playing=!vid.paused,position=vid.currentTime;
+  vid.pause();vid.controls=false;frame.classList.remove('playing');
+  vid.setAttribute('aria-label',title);play.setAttribute('aria-label','播放'+title);
+  vid.poster='media/'+poster+'-signed.webp';
+  vid.src='media/'+file+'-signed.mp4';
+  vid.load();
+  if(playing){
+   if(article.id==='valley')vid.currentTime=position;
+   vid.play().catch(()=>{vid.controls=true;frame.classList.add('playing')});
+  }
+ }
+}
+const viewer=$('#lightbox'),zoomed=$('#largeStill'),galleryTitle=$('#photoTitle');
+let groupPhotos=[],currentShot=0;
+function changeStill(index){
+ currentShot=(index+groupPhotos.length)%groupPhotos.length;
+ const src=groupPhotos[currentShot].querySelector('img');
+ zoomed.src=src.src;zoomed.alt=src.alt;galleryTitle.textContent=src.alt;
+ viewer.querySelector('output').textContent=(currentShot+1)+' / '+groupPhotos.length;
+}
+for(const shot of all('button.still')){
+ shot.onclick=()=>{
+  groupPhotos=Array.from(shot.parentElement.querySelectorAll('button.still'));
+  media.forEach(m=>m.pause());changeStill(groupPhotos.indexOf(shot));viewer.showModal();
+ }
+}
+viewer.querySelector('.lightbar button').onclick=()=>viewer.close();
+viewer.querySelectorAll('.lightnav button').forEach((b,i)=>b.onclick=()=>changeStill(currentShot+(i?1:-1)));
+viewer.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();changeStill(currentShot+(e.key==='ArrowRight'?1:-1))}};
+viewer.onclick=e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()}};
+let touchX=0;
+zoomed.addEventListener('touchstart',e=>{touchX=e.touches.length===1?e.touches[0].clientX:0},{passive:true});
+zoomed.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchX;if(touchX&&Math.abs(dx)>50)changeStill(currentShot+(dx<0?1:-1));touchX=0},{passive:true});
